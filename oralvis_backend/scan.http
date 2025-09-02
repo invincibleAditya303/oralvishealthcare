@@ -1,0 +1,9 @@
+POST http://localhost:5000/register
+Content-Type: application/json
+
+{
+    "email": "bob@example.com",
+    "password": "bob@2025",
+    "role": "technician"
+}
+###
